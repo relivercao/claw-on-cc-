@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+package-lock.json
+snake-game/
+src/hello.ts
